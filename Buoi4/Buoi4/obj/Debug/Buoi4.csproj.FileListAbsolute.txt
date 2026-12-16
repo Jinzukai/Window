@@ -1,0 +1,16 @@
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\bin\Debug\Buoi4.exe.config
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\bin\Debug\Buoi4.exe
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\bin\Debug\Buoi4.pdb
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.csproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.Form1.resources
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.Form2.resources
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.Properties.Resources.resources
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.csproj.GenerateResource.cache
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.exe
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.pdb
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.exe.config
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.Form3.resources
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.Form4.resources
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.Form5.resources
+C:\Users\ADMIN\source\repos\Buoi4\Buoi4\obj\Debug\Buoi4.Form6.resources
